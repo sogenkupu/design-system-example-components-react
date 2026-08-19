@@ -18,6 +18,11 @@ export default defineConfig({
       fileName: (ext) => `index.${ext}.js`,
     },
     emptyOutDir: false,
+    rollupOptions: {
+      // React must stay external: a library build that inlines React ships a
+      // second copy, which breaks hooks ("Invalid hook call") in any host app.
+      external: [/^react($|\/)/, /^react-dom($|\/)/],
+    },
   },
   test: {
     projects: [

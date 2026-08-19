@@ -1,0 +1,101 @@
+{
+  "projectId": "853f288a-6460-4d30-bb38-d4397bde2cc3",
+  "pkg": "@digital-go-jp/design-system-example-components-react",
+  "globalName": "DADS",
+  "shape": "storybook",
+  "storybookConfigDir": ".storybook",
+  "storybookStatic": ".design-sync/sb-reference",
+  "buildCmd": "npm run build",
+  "entry": "dist/index.es.js",
+  "titleMap": {
+    "アコーディオン": "Accordion",
+    "インプットテキスト": "Input",
+    "引用ブロック": "Blockquote",
+    "箇条書きリスト": "List",
+    "画像": "Image",
+    "カルーセル": "Carousel",
+    "緊急時バナー": "EmergencyBanner",
+    "Button": "EmergencyBannerButton",
+    "Heading": "EmergencyBannerHeading",
+    "検索ボックス": "SearchBox",
+    "水平メニュー": "HorizontalMenu",
+    "ステップナビゲーション": "StepNavigation",
+    "説明リスト": "Dl",
+    "セレクトボックス": "Select",
+    "タブ": "Tab",
+    "チェックボックス": "Checkbox",
+    "チップラベル": "ChipLabel",
+    "ディスクロージャー": "Disclosure",
+    "ディバイダー": "Divider",
+    "テキストエリア": "Textarea",
+    "ノティフィケーションバナー": "NotificationBanner",
+    "Close": "NotificationBannerClose",
+    "MobileClose": "NotificationBannerMobileClose",
+    "パンくずナビゲーション": "Breadcrumbs",
+    "ハンバーガーメニューボタン": "HamburgerMenuButton",
+    "Consolidated": "DatePicker",
+    "Separated": "SeparatedDatePicker",
+    "ファイルアップロード／ドロップエリア": "FileUpload",
+    "プログレスインジケーター": "ProgressIndicator",
+    "ボタン": "Button",
+    "見出し": "Heading",
+    "メニューリスト": "MenuList",
+    "メニューリストボックス": "MenuListBox",
+    "モーダルダイアログ": "ModalDialog",
+    "ユーティリティリンク": "UtilityLink",
+    "ラジオボタン": "Radio",
+    "ランゲージセレクター": "LanguageSelector",
+    "ArrowIcon": "LanguageSelectorArrowIcon",
+    "GlobeIcon": "LanguageSelectorGlobeIcon",
+    "GlobeWithLabelIcon": "LanguageSelectorGlobeWithLabelIcon",
+    "Menu": "LanguageSelectorMenu",
+    "MenuItem": "LanguageSelectorMenuItem",
+    "リソースリスト": "ResourceList",
+    "リンク": "Link",
+    "カード": null,
+    "カレンダー": null,
+    "テーブル": null,
+    "ドロワー": null,
+    "スクロールトップボタン": null,
+    "ページネーション": null
+  },
+  "overrides": {
+    "NotificationBanner": {
+      "skip": [
+        "component-dads-v2-notificationbanner-parts-icon--playground"
+      ]
+    },
+    "EmergencyBannerButton": {
+      "skip": [
+        "component-dads-v2-languageselector-parts-button--playground"
+      ]
+    },
+    "ModalDialog": {
+      "skip": [
+        "component-dads-v1-modaldialog--example",
+        "component-dads-v1-modaldialog--dialog-with-horizontal-actions",
+        "component-dads-v1-modaldialog--alert-dialog"
+      ],
+      "cardMode": "single",
+      "primaryStory": "Playground"
+    },
+    "Button": {
+      "cardMode": "column"
+    },
+    "LanguageSelector": {
+      "cardMode": "column"
+    },
+    "SearchBox": {
+      "cardMode": "column"
+    },
+    "DatePicker": {
+      "cardMode": "single",
+      "primaryStory": "Playground"
+    },
+    "SeparatedDatePicker": {
+      "cardMode": "single",
+      "primaryStory": "Playground"
+    }
+  },
+  "readmeHeader": ".design-sync/conventions.md"
+}
